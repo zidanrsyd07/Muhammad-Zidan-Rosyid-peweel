@@ -2,17 +2,21 @@
 
 namespace App\Models;
 
-use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
 class UserModel extends Model
 {
-    use HasFactory;
+    protected $table = 'users';
+    protected $fillable = ['nama', 'nim', 'kelas_id'];
 
-    protected $guarded = ['id'];
-    protected $table = 'zidan';
-
-    public function kelas() {
+    public function kelas()
+    {
         return $this->belongsTo(Kelas::class, 'kelas_id');
+    }
+
+    // ➕ Tambahin ini biar bisa dipanggil di controller
+    public function getUser()
+    {
+        return $this->with('kelas')->get();
     }
 }

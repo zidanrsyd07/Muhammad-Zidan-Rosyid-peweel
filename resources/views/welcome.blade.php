@@ -31,11 +31,13 @@
 </head>
 <body>
     <img src="{{ asset($profile['foto']) }}" alt="Foto Profil" class="profile-img">
-    
-    <div class="info">
-        <div>Nama: {{ $profile['nama'] }}</div>
-        <div>Kelas: {{ $profile['kelas'] }}</div>
-        <div>NPM: {{ $profile['npm'] }}</div>
-    </div>
+
+<div class="info">
+    <div>Nama: {{ $profile['nama'] }}</div>
+    <div>Kelas: {{ $profile['kelas'] }}</div>
+    <div>NPM: {{ $profile['npm'] }}</div>
+</div>
+
+
 </body>
 </html>

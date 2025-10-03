@@ -8,13 +8,15 @@ class ProfileController extends Controller
 {
     public function index()
     {
+        // Data profile (bisa nanti diambil dari database)
         $profile = [
+            'foto' => 'foto.jpeg',   // nama file di dalam folder public/
             'nama' => 'Muhammad Zidan Rosyid',
             'kelas' => 'C',
-            'npm'   => '2317051044',
-            'foto'  => 'images/foto.jpeg' 
+            'npm'  => '2317051044'
         ];
 
-        return view('profile', compact('profile'));
+        // kirim data ke view
+        return view('welcome', compact('profile'));
     }
 }
