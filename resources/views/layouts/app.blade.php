@@ -13,10 +13,10 @@
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             display: flex;
             flex-direction: column;
-            min-height: 100vh; /* biar penuh layar */
+            min-height: 100vh;
         }
         main {
-            flex: 1; /* isi konten dorong footer ke bawah */
+            flex: 1;
         }
         .navbar {
             background: linear-gradient(90deg, #0d6efd, #0056b3);
@@ -52,8 +52,29 @@
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="/user"><i class="bi bi-list-ul"></i> List User</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/user/create"><i class="bi bi-plus-circle"></i> Tambah User</a></li>
+                    <!-- Menu User -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="/user">
+                            <i class="bi bi-list-ul"></i> List User
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/user/create">
+                            <i class="bi bi-plus-circle"></i> Tambah User
+                        </a>
+                    </li>
+
+                    <!-- Menu Mata Kuliah -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="/mata-kuliah">
+                            <i class="bi bi-journal-bookmark"></i> List Mata Kuliah
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/mata-kuliah/create">
+                            <i class="bi bi-plus-square"></i> Tambah Mata Kuliah
+                        </a>
+                    </li>
                 </ul>
             </div>
         </div>
